@@ -1,0 +1,4 @@
+Private local administrator
+Email: admin@forma.local
+Password: f5689ded5072bf24b4a61483
+Keep this file private.

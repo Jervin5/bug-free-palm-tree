@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Forma — Everyday tech, in color</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preload" href="/img/1.webp" as="image" />
+  </head>
+  <body>
+    <div id="promo">
+      Free shipping on orders ₹2,500+ <i></i> Save 10% with <b>FORMA10</b>
+    </div>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/"><img src="/icon.svg" alt="" />Forma</a>
+        <nav>
+          <button data-cat="All">Shop all</button
+          ><button data-cat="Audio">Audio</button
+          ><button data-cat="Desk">Desk</button
+          ><button data-cat="Wearables">Wearables</button>
+        </nav>
+        <div class="tools">
+          <label id="search"
+            ><span data-icon="search"></span
+            ><input
+              type="search"
+              placeholder="Search products"
+              aria-label="Search products"
+              id="query" /></label
+          ><button
+            data-act="account"
+            aria-label="Account"
+            title="Account"
+            data-icon="user"
+          ></button
+          ><button
+            data-act="wishlist"
+            aria-label="Wishlist"
+            title="Wishlist"
+            id="wishlist"
+          ></button
+          ><button
+            data-act="cart"
+            aria-label="Shopping bag"
+            title="Shopping bag"
+            id="bag"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="hero" aria-label="Featured collection"></section>
+      <section id="shop">
+        <div class="line top">
+          <h2 id="heading">Shop the collection</h2>
+          <select id="sort" aria-label="Sort products">
+            <option value="default">Featured</option>
+            <option value="low">Price: Low to high</option>
+            <option value="high">Price: High to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </div>
+        <div class="line filters">
+          <div id="cats"></div>
+          <button id="filters" aria-label="Product filters" data-act="filter">
+            <span data-icon="filter"></span>Filters
+          </button>
+        </div>
+        <div id="extra" hidden>
+          <label
+            >Max price
+            <input
+              type="range"
+              id="range"
+              min="0"
+              value="6000"
+              max="6000" /><output id="limit"></output></label
+          ><label><input type="checkbox" id="available" /> In stock only</label
+          ><button data-act="reset">Reset</button>
+        </div>
+        <div id="grid"></div>
+      </section>
+      <div class="benefits">
+        <div>
+          <span data-icon="truck"></span><b>Free shipping</b>On orders of ₹2,500
+          or more
+        </div>
+        <div>
+          <span data-icon="box"></span><b>Explore in 3D</b>Rotate every product
+        </div>
+        <div>
+          <span data-icon="clock"></span><b>Track your order</b>From checkout to
+          delivery
+        </div>
+      </div>
+      <footer class="line">
+        <b>Forma / Demo store</b><button data-act="orders">My orders</button
+        ><button data-act="help">Help &amp; delivery</button
+        ><a href="#">Back to top ↑</a>
+      </footer>
+    </main>
+    <dialog id="panel"></dialog>
+    <div id="message" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

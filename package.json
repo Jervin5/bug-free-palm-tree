@@ -1,0 +1,13 @@
+{
+  "name": "forma-shop",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/store.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

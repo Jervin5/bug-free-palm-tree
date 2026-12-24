@@ -1,0 +1,28 @@
+
+> forma-shop@1.0.0 test
+> node --test tests/store.test.mjs
+
+▶ Forma integration
+  ✔ catalog, guest cart, wishlist and stock limits (115.854561ms)
+  ✔ duplicate account, incorrect password and manager authorization (140.839778ms)
+  ✔ checkout verifies address, price, discount, cart and total (12.824857ms)
+  ✔ order isolation and cancellation restores stock once (7.706519ms)
+  ✔ one remaining unit, competing checkout and stale manager edit (134.73798ms)
+  ✔ manager fulfillment and verified-only reviews (16.377182ms)
+  ✔ create and archive a product (9.007729ms)
+  ✔ shipping threshold, account logout, persistence and private file isolation (146.630884ms)
+✔ Forma integration (777.527279ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 888.482918
+PASS responsive layouts, slideshow, search, filters and sorting
+PASS live 3D rotation, wishlist, bag, coupon, registration and checkout
+PASS independent manager session, inventory edit and shipping updates
+PASS mobile review, saved address, cancellation and sign-out
+
+Environment: Linux, Node 24, Chromium (software WebGL), desktop and mobile viewports. Native Windows batch execution and physical devices were not tested.
